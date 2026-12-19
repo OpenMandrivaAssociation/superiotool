@@ -5,7 +5,7 @@
 Summary:	Detect which Super I/O you have on your mainboard
 Name:		%{name}
 Version:	20121019
-Release:	1
+Release:	2
 Source0:	%{name}-%{svnversion}.tar.bz2
 License:	GPL
 Group:		System/Kernel and hardware
@@ -23,7 +23,7 @@ of the Super I/O.
 
 %prep
 %setup -q -n %name
-%patch0 -p1
+%patch 0 -p1
 
 %build
 %make
